@@ -1,0 +1,8 @@
+<resources>
+    <string name="t">Добавить задачу</string>
+    <string name="str1">Заголовок задачи</string>
+    <string name="str2">16:30</string>
+    <string name="str3">14.01.2021</string>
+    <string name="str4">Описание задачи</string>
+    <string name="str5">Записать задачу</string>
+</resources>

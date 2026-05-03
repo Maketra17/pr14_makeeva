@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#60d394"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Изменить будильник"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/batten"
+            android:src="@drawable/q"
+            android:scaleType="centerInside" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+        <EditText
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            android:hint="16:30"
+            android:background="@drawable/textredakt"
+            android:padding="10dp" />
+        <EditText
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:background="@drawable/textredakt"
+            android:hint="14.01.2021"
+            android:padding="10dp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Повторять каждый день"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+        <TableRow android:padding="4dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/kvadr" />
+            <TextView android:text=" Понедельник" android:textColor="#FFFFFF" android:textSize="16sp" />
+        </TableRow>
+
+        <TableRow android:padding="4dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/kvadr" />
+            <TextView android:text=" Вторник" android:textColor="#FFFFFF" android:textSize="16sp" />
+        </TableRow>
+
+        <TableRow android:padding="4dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/kvadr" />
+            <TextView android:text=" Среда" android:textColor="#FFFFFF" android:textSize="16sp" />
+        </TableRow>
+
+        <TableRow android:padding="4dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/kvadr" />
+            <TextView android:text=" Четверг" android:textColor="#FFFFFF" android:textSize="16sp" />
+        </TableRow>
+
+        <TableRow android:padding="4dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/kvadr" />
+            <TextView android:text=" Пятница" android:textColor="#FFFFFF" android:textSize="16sp" />
+        </TableRow>
+
+        <TableRow android:padding="4dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/kvadr" />
+            <TextView android:text=" Суббота" android:textColor="#FFFFFF" android:textSize="16sp" />
+        </TableRow>
+
+        <TableRow android:padding="4dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/kvadr" />
+            <TextView android:text=" Воскресенье" android:textColor="#FFFFFF" android:textSize="16sp" />
+        </TableRow>
+    </TableLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/zelenbatten"
+        app:backgroundTint="#F25C54"
+        android:text="Удалить будильник"
+        android:textColor="#FFFFFF" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/zelenbatten"
+        android:text="Сохранить будильник"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

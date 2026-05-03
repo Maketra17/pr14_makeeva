@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#60d394"
+    android:columnCount="2"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_gravity="center_vertical"
+        android:text="Профиль пользователя"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/batten"
+        android:src="@drawable/q"
+        android:scaleType="centerInside"
+        />
+
+    <ImageView
+        android:layout_width="193dp"
+        android:layout_height="193dp"
+        android:layout_columnSpan="2"
+        android:layout_gravity="center"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="40dp"
+        android:src="@drawable/gedvfx" />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_columnSpan="2"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"
+        android:text="Вход не выполнен"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_columnSpan="2"
+        android:layout_marginBottom="16dp"
+        android:text="Войти"
+        android:background="@drawable/zelenbatten"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_columnSpan="2"
+        android:background="@drawable/zelenbatten"
+        android:text="Регистрация"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="173dp"
+        android:layout_rowWeight="1"
+        android:layout_columnSpan="2" />
+
+</GridLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zelen">#60d394</color>
+    <color name="CvetloZelen">#aaf683</color>
+    <color name="kracn">#ee6055</color>
+    <color name="CvetloKracn">#ff9b85</color>
+    <color name="bel">#FFFFFF</color>
+    <color name="cer">#D9D9D9</color>
+</resources>
